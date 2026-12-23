@@ -39,11 +39,11 @@ gitsubmodule:
 	git submodule init && git submodule update
 
 ${PREBUILT_IMAGE}:
-	wget https://download.amd.com/opendownload/pynq/noble.aarch64.4.0.0.tar.gz -O $@
+	wget https://download.amd.com/opendownload/pynq/noble.aarch64.4.1.0.tar.gz -O $@
 	@echo "Got $@"
 
 ${PREBUILT_SDIST}:
-	wget https://download.amd.com/opendownload/pynq/pynq-4.0.0.tar.gz -O $@
+	wget https://download.amd.com/opendownload/pynq/pynq-v4.1.0.tar.gz -O $@
 	@echo "Got $@"
 
 pynqremote-4gb: AUP_ZU3_DDR4_CONFIG := 4
